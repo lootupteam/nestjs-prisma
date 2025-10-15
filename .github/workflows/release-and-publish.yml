@@ -27,7 +27,7 @@ jobs:
           run_install: false
 
       - name: 'Use NodeJS v.20'
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         with:
